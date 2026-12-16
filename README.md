@@ -2,7 +2,7 @@
 
 Build a character from JSON, edit the resulting BLEND and compare exported GLBs at the same scale in a local browser. Blender reopens the saved file, checks the resting mesh and imports the GLB again.
 
-Start with the [quickstart](QUICKSTART.md), [automation example](AGENT.md) or [release notes](CHANGES.md). This source-only alpha supports Windows x64 with Python 3.13.5 and Blender 5.3.1. Use that exact stack for fingerprint comparisons. WSL produces different output and rejects several builds. Linux and macOS are unsupported.
+Start with the [quickstart](QUICKSTART.md), [agent instructions and automation example](AGENTS.md) or [release notes](CHANGES.md). This source-only alpha supports Windows x64 with Python 3.13.5 and Blender 5.3.1. Use that exact stack for fingerprint comparisons. WSL produces different output and rejects several builds. Linux and macOS are unsupported.
 
 See [contributing](CONTRIBUTING.md) for tests and [security](SECURITY.md) for confidential reporting.
 
