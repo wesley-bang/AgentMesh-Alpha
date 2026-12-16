@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentMesh · 白模檢視器</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">AgentMesh</a>
+    <span class="divider" aria-hidden="true"></span>
+    <h1>白模檢視器</h1>
+    <span class="local">本機工作區</span>
+  </header>
+  <main class="layout">
+    <section class="workspace" aria-labelledby="compare-title">
+      <div class="workspace-head">
+        <div><h2 id="compare-title">模型比較</h2><p id="camera-readout">同步正交相機</p></div>
+        <button id="reset-camera" type="button">重置相機</button>
+      </div>
+      <div class="toolbar">
+        <div id="views" aria-label="正交視角" role="group"></div>
+        <div class="mode-row">
+          <label>顯示 <select id="mode">
+            <option value="neutral">中性灰</option>
+            <option value="original">原始材質</option>
+            <option value="wire">線框</option>
+          </select></label>
+          <label class="checkbox"><input type="checkbox" id="bones"> 骨架</label>
+          <span>拖曳旋轉 · Shift + 拖曳平移 · 滾輪縮放</span>
+        </div>
+      </div>
+      <p id="app-status" class="message" role="status" hidden></p>
+      <div class="stages" id="stages"></div>
+      <template id="stage-template">
+        <article class="stage">
+          <header class="stage-head"><div><h3></h3><p class="slot-label">尚未載入</p></div><output class="height">—</output></header>
+          <div class="stage-window">
+            <canvas tabindex="0" aria-describedby="camera-keys"></canvas>
+            <span class="empty">尚未載入 GLB</span>
+          </div>
+          <div class="stage-foot">
+            <p class="facts">選擇預設或開啟本機 GLB。</p>
+            <p class="identity" hidden></p>
+            <div class="preset-buttons" aria-label="載入預設" role="group"></div>
+            <details>
+              <summary>開啟本機匯出</summary>
+              <form class="import-form">
+                <label>GLB <input name="glb" type="file" accept=".glb" required></label>
+                <label>配對 metadata.json <input name="metadata" type="file" accept=".json" required></label>
+                <label>建置 commit（可留空） <input name="commit" type="text" maxlength="40" pattern="[a-fA-F0-9]{40}" placeholder="40 位 Git SHA"></label>
+                <button type="submit">載入本機檔案</button>
+              </form>
+            </details>
+            <details class="model-details" hidden>
+              <summary>來源與實際 metadata</summary>
+              <pre class="metadata" tabindex="0"></pre>
+            </details>
+            <p class="slot-status" role="status" hidden></p>
+          </div>
+        </article>
+      </template>
+      <p class="sr-only" id="camera-keys">方向鍵旋轉，Shift 加方向鍵平移，加減號縮放，Home 重置。</p>
+      <p class="mode-hint">中性灰預覽保留原材質的透明遮罩，材質覆寫僅作用於檢視畫面。</p>
+    </section>
+    <aside class="sidebar" aria-label="重建與審閱">
+      <section class="side-panel">
+        <h2>候選參數</h2>
+        <form id="parameter-form">
+          <fieldset id="parameters" disabled>
+            <label for="model-id">候選原型</label>
+            <select id="model-id"></select>
+            <p id="model-description" class="muted"></p>
+            <div class="param-head"><span>參數 / 已支援範圍</span><span>候選值</span></div>
+            <div id="parameter-fields"></div>
+            <div class="parameter-actions">
+              <button class="primary" id="rebuild" type="submit">重建候選 GLB</button>
+              <button id="reset-parameters" type="button">恢復預設參數</button>
+              <button id="save-config" type="button">下載設定 JSON</button>
+            </div>
+          </fieldset>
+        </form>
+        <p id="build-status" class="message" role="status" hidden></p>
+        <details id="parameter-comparison">
+          <summary>已載入模型參數對照</summary>
+          <table><thead><tr><th>參數</th><th>基準</th><th>候選</th></tr></thead><tbody></tbody></table>
+        </details>
+      </section>
+      <section class="side-panel review-panel">
+        <h2>人工驗收紀錄</h2>
+        <label for="notes">意見</label>
+        <textarea id="notes" rows="4" maxlength="10000" placeholder="記下觀察到的差異或待確認項目"></textarea>
+        <div class="review-actions">
+          <button id="save-image" type="button" disabled>下載比較截圖</button>
+          <button id="save-review" type="button" disabled>下載審閱 JSON</button>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

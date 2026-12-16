@@ -1,0 +1,199 @@
+{
+  "manifest": "f7c98379c240d129fe121f1a9b481e74a569b2c870259c6a40f10274d8a580e5",
+  "presets": {
+    "short": {
+      "source": "adfd242317aaabc773f31f7fff7b013979fbb5baa47e97427a78913d9cb4e979",
+      "parameters": {
+        "height": 1.65,
+        "head_ratio": 1.2,
+        "shoulder_width": 1,
+        "torso_length": 0.8,
+        "waist_width": 1,
+        "hip_width": 1,
+        "arm_length": 1,
+        "leg_length": 0.8,
+        "hand_size": 1,
+        "foot_size": 1,
+        "face_width": 1,
+        "eye_size": 1,
+        "eye_spacing": 1,
+        "chin_length": 1,
+        "chin_width": 1,
+        "cheek_fullness": 0
+      },
+      "measurements": {
+        "height_m": 1.649999976158142,
+        "hip_fraction": 0.5345848189640742,
+        "approx_heads": 4.892243216667244
+      },
+      "coverage": {
+        "AM_Liner": "f0051f2abe06aa8da07c3bde1ac8dbf6ffd8d0854f9b9453788c30b37ff212bc",
+        "AM_Lash": "aa6a6192e22ca06bcd07a93fc90107b41bb3f23698f7d07acd5e2240a070d87e",
+        "AM_Brow": "fe6ba4d0a5d4157a20e61aa1d9280191858bfbbf82a3a47f3f04a8b7799503ef",
+        "AM_Iris": "392ac7cdfb16254a8b866397ada502c301a59cb05c849fe9ecf084091a0b072c",
+        "AM_Catchlight": "507e168b496ce6f14bff83409208db232b67223a9f11eaf74841d3aec4aa4b55",
+        "AM_Expression": "ae327615fa3d513d4f58fd93fc5dab4ea1768c78354725a01ee8b9f4ff71bbc7"
+      },
+      "signature": {
+        "bones": "581c0248faddd924b6dd5f56bf474b9a76051a8ecb84e1489832c00b019de386",
+        "AM_Body_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "AM_Body": {
+          "xyz": "07bccc3d55c8c43fc836296096c70fcf235f667e8379b9b9db0131e2f11dc93d",
+          "faces": "7ea39b546661ec184fe389ed852a21e6a8b841582fa7894a03fb53e3903f46e0",
+          "uv": "4fc7ae2deda7d2f443c9db8dacd093523a53d37c44807eaf61a92db492eb1ceb",
+          "keys": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "weights": "9af77c7cb8dab9ee34aa761ac1d0f8b14f7ce5b254da24da2a98e417cf9910da",
+          "slots": [
+            "AM_Porcelain"
+          ],
+          "modifiers": [
+            [
+              "ARMATURE",
+              true,
+              true,
+              false,
+              true,
+              false,
+              "",
+              true
+            ]
+          ],
+          "normals": "f7c46eaba3af3dcff54be8bdcd0ebbf47b5e08bc01b6fa8954037c8aaa57fd96"
+        },
+        "AM_Face_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "AM_Face": {
+          "xyz": "f953fc0abcf8fe83ac2a8f5fe617b369c00cccc946c2c4ee232821a63544c4a7",
+          "faces": "a47679a83821fb8e0a5a9eb0b7e122dfb33c089b62b5437bc2000fbf44298d2d",
+          "uv": "4c26aa5e54196fd6379ad0c84a6be540deaa907940a74d243e7b66c0a807e7d7",
+          "keys": "7928e0d83604561a508d4f27e088b30a2858842f4a2147fa72bc2aa096f9d2cf",
+          "weights": "17191da250157377880cd45de6af71c6b2087c29b8627dbf82e3d2a7aa63a923",
+          "slots": [
+            "AM_Mouth",
+            "AM_Sclera",
+            "AM_Liner",
+            "AM_Lash",
+            "AM_Brow",
+            "AM_Iris",
+            "AM_Catchlight",
+            "AM_Complexion",
+            "AM_Expression"
+          ],
+          "modifiers": [
+            [
+              "ARMATURE",
+              true,
+              true,
+              false,
+              true,
+              false,
+              "",
+              true
+            ]
+          ],
+          "normals": "2435a429307f5ba38b04d8bcf270ec7d8855eddd06201c8c351c8123bebaa85d"
+        },
+        "AM_Humanoid_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "pose": "cf5dca0ad821b66a3322cda447019bdc29f2bd8193d3b090ae44d3e840775f78"
+      },
+      "blend_sha256": "b66ef9a48a2b7dfdc2f60b62f1748fec9d0f6d97b1f1f4b099ee4c956406379f",
+      "glb_sha256": "5ef6474c0eb12f94566e0795e3dbdcada0452fe7812372e9808ccb8972fe011a"
+    },
+    "long": {
+      "source": "adfd242317aaabc773f31f7fff7b013979fbb5baa47e97427a78913d9cb4e979",
+      "parameters": {
+        "height": 1.65,
+        "head_ratio": 0.8,
+        "shoulder_width": 1,
+        "torso_length": 1.2,
+        "waist_width": 1,
+        "hip_width": 1,
+        "arm_length": 1,
+        "leg_length": 1.2,
+        "hand_size": 1,
+        "foot_size": 1,
+        "face_width": 1,
+        "eye_size": 1,
+        "eye_spacing": 1,
+        "chin_length": 1,
+        "chin_width": 1,
+        "cheek_fullness": 0
+      },
+      "measurements": {
+        "height_m": 1.649999976158142,
+        "hip_fraction": 0.5982097798869073,
+        "approx_heads": 9.222156704404929
+      },
+      "coverage": {
+        "AM_Liner": "f0051f2abe06aa8da07c3bde1ac8dbf6ffd8d0854f9b9453788c30b37ff212bc",
+        "AM_Lash": "aa6a6192e22ca06bcd07a93fc90107b41bb3f23698f7d07acd5e2240a070d87e",
+        "AM_Brow": "fe6ba4d0a5d4157a20e61aa1d9280191858bfbbf82a3a47f3f04a8b7799503ef",
+        "AM_Iris": "392ac7cdfb16254a8b866397ada502c301a59cb05c849fe9ecf084091a0b072c",
+        "AM_Catchlight": "507e168b496ce6f14bff83409208db232b67223a9f11eaf74841d3aec4aa4b55",
+        "AM_Expression": "ae327615fa3d513d4f58fd93fc5dab4ea1768c78354725a01ee8b9f4ff71bbc7"
+      },
+      "signature": {
+        "bones": "1d63e1af97aed8af74932ff64e14c831a4de0ebadbce0bb802302104886033a0",
+        "AM_Body_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "AM_Body": {
+          "xyz": "84020d7e869d51d31f5b4cdc579971c9e733a4f546dfa13456a5c7b93a84e0db",
+          "faces": "7ea39b546661ec184fe389ed852a21e6a8b841582fa7894a03fb53e3903f46e0",
+          "uv": "4fc7ae2deda7d2f443c9db8dacd093523a53d37c44807eaf61a92db492eb1ceb",
+          "keys": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "weights": "9af77c7cb8dab9ee34aa761ac1d0f8b14f7ce5b254da24da2a98e417cf9910da",
+          "slots": [
+            "AM_Porcelain"
+          ],
+          "modifiers": [
+            [
+              "ARMATURE",
+              true,
+              true,
+              false,
+              true,
+              false,
+              "",
+              true
+            ]
+          ],
+          "normals": "fc60aeb29c772ab28c2ccce84454533c64c026a754ffbf5203b6de279fdb9650"
+        },
+        "AM_Face_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "AM_Face": {
+          "xyz": "ebbc772c5e9bd37c2cdd3ce8adcbf2a220e49765b6a0eabba6b41c42b5142678",
+          "faces": "a47679a83821fb8e0a5a9eb0b7e122dfb33c089b62b5437bc2000fbf44298d2d",
+          "uv": "4c26aa5e54196fd6379ad0c84a6be540deaa907940a74d243e7b66c0a807e7d7",
+          "keys": "d6a81f63b9a9bc2728b28ae5cf0907d228cd32ff211e809a125bf2830c9120c4",
+          "weights": "17191da250157377880cd45de6af71c6b2087c29b8627dbf82e3d2a7aa63a923",
+          "slots": [
+            "AM_Mouth",
+            "AM_Sclera",
+            "AM_Liner",
+            "AM_Lash",
+            "AM_Brow",
+            "AM_Iris",
+            "AM_Catchlight",
+            "AM_Complexion",
+            "AM_Expression"
+          ],
+          "modifiers": [
+            [
+              "ARMATURE",
+              true,
+              true,
+              false,
+              true,
+              false,
+              "",
+              true
+            ]
+          ],
+          "normals": "d470e3cad03c14081f7ba45eb9c3427b5443e06b0b7595e20a7089ca2538ddf6"
+        },
+        "AM_Humanoid_transform": "2163c9d76567ed72097e8c4d524c30a2163c6be4ef7565c48b3eb350242b07ae",
+        "pose": "cf5dca0ad821b66a3322cda447019bdc29f2bd8193d3b090ae44d3e840775f78"
+      },
+      "blend_sha256": "7a376528557aed74f7e8bad096df5ed767dac412f96356a3e4181a48638d7bc0",
+      "glb_sha256": "15a1942041b9686a33be822c00f95badbfb0f2d993f497929b7a944a41e7b477"
+    }
+  }
+}

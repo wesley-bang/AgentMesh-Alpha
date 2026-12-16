@@ -1,0 +1,21 @@
+{
+  "model": "anime_female_01",
+  "parameters": {
+    "height": 1.78,
+    "head_ratio": 0.93,
+    "shoulder_width": 1.08,
+    "torso_length": 0.96,
+    "waist_width": 1.07,
+    "hip_width": 1.06,
+    "arm_length": 1.07,
+    "leg_length": 1.1,
+    "hand_size": 1.07,
+    "foot_size": 1.05,
+    "face_width": 0.96,
+    "eye_size": 1.04,
+    "eye_spacing": 0.98,
+    "chin_length": 1.06,
+    "chin_width": 0.97,
+    "cheek_fullness": 0.5
+  }
+}

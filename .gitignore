@@ -1,0 +1,10 @@
+.work/
+.venv/
+__pycache__/
+*.egg-info/
+*.blend[0-9]*
+assets/source/*.vrm
+assets/source/*.zip
+output/
+build/
+dist/

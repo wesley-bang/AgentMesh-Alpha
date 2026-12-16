@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model"
+  ],
+  "properties": {
+    "model": {
+      "const": "anime_female_01"
+    },
+    "parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "height": {
+          "type": "number",
+          "default": 1.65,
+          "minimum": 1.5,
+          "maximum": 1.84,
+          "description": "Ground to crown",
+          "x-unit": "m",
+          "x-method": "uniform after rest warp",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "head_ratio": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.1,
+          "description": "Relative head scale around upper neck",
+          "x-unit": "factor",
+          "x-method": "neck blend",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "shoulder_width": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.12,
+          "description": "Clavicle span",
+          "x-unit": "factor",
+          "x-method": "upper chest lateral taper",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "torso_length": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.1,
+          "description": "Pelvis to neck distance",
+          "x-unit": "factor",
+          "x-method": "integrated vertical ramp",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "waist_width": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.88,
+          "maximum": 1.15,
+          "description": "Waist breadth",
+          "x-unit": "factor",
+          "x-method": "lumbar bell",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "hip_width": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.13,
+          "description": "Hip breadth",
+          "x-unit": "factor",
+          "x-method": "pelvic bell",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "arm_length": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.12,
+          "description": "Shoulder to wrist reach",
+          "x-unit": "factor",
+          "x-method": "axial ramp",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "leg_length": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.89,
+          "maximum": 1.12,
+          "description": "Ankle to hip length",
+          "x-unit": "factor",
+          "x-method": "integrated vertical ramp",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "hand_size": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.88,
+          "maximum": 1.14,
+          "description": "Palm and finger scale",
+          "x-unit": "factor",
+          "x-method": "wrist blend",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "foot_size": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.12,
+          "description": "Foot scale",
+          "x-unit": "factor",
+          "x-method": "ankle blend",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "face_width": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.92,
+          "maximum": 1.08,
+          "description": "Facial breadth",
+          "x-unit": "factor",
+          "x-method": "anterior falloff",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "eye_size": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.94,
+          "maximum": 1.06,
+          "description": "Orbital aperture and iris",
+          "x-unit": "factor",
+          "x-method": "paired orbital field",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "eye_spacing": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.94,
+          "maximum": 1.06,
+          "description": "Orbital centre spacing",
+          "x-unit": "factor",
+          "x-method": "paired translation",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "chin_length": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.1,
+          "description": "Chin extension below mouth",
+          "x-unit": "factor",
+          "x-method": "lower face ramp",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "chin_width": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.9,
+          "maximum": 1.1,
+          "description": "Chin breadth",
+          "x-unit": "factor",
+          "x-method": "jaw taper",
+          "x-models": [
+            "anime_female_01"
+          ]
+        },
+        "cheek_fullness": {
+          "type": "number",
+          "default": 0,
+          "minimum": -1,
+          "maximum": 1,
+          "description": "Cheek projection",
+          "x-unit": "3 mm at 1",
+          "x-method": "paired malar bell",
+          "x-models": [
+            "anime_female_01"
+          ]
+        }
+      }
+    }
+  }
+}

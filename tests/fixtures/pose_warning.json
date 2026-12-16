@@ -1,0 +1,7 @@
+{
+  "model": "anime_female_01",
+  "parameters": {
+    "torso_length": 1.1,
+    "arm_length": 0.9
+  }
+}
